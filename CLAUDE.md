@@ -120,9 +120,9 @@ t-wada style RED → GREEN → REFACTOR independent commits. test-unit. All test
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/swift_gem` — scaffold origin
-- `~/dev/src/github.com/bash0C7/rb-translation-mac` — sibling with the same helper subprocess layout
-- `~/dev/src/github.com/bash0C7/rb-vision-mac` — sibling on the C extension scaffold
+- `~/dev/src/github.com/minishibakobo/swift_gem` — scaffold origin
+- `~/dev/src/github.com/minishibakobo/rb-translation-mac` — sibling with the same helper subprocess layout
+- `~/dev/src/github.com/minishibakobo/rb-vision-mac` — sibling on the C extension scaffold
 
 ## Environment requirements
 
