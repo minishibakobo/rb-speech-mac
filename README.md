@@ -14,7 +14,7 @@ Ruby binding for Apple's Speech framework on macOS / Apple Silicon. Transcribes 
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-speech-mac.git
+git clone https://github.com/minishibakobo/rb-speech-mac.git
 cd rb-speech-mac
 bundle install
 bundle exec rake compile

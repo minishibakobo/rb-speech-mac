@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Ruby binding for Apple Speech framework on macOS"
   spec.description = "Calls Apple Speech framework's file-based speech recognition (SFSpeechURLRecognitionRequest) from Ruby on macOS / Apple Silicon, via a TCC-permitted helper subprocess built and signed at install time."
-  spec.homepage = "https://github.com/bash0C7/rb-speech-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-speech-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-speech-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-speech-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|
